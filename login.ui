@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LoginWindow</class>
+ <widget class="QWidget" name="LoginWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>670</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>500</width>
+    <height>670</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>PetInGO - Giriş Yap</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#LoginWindow {
+    background-color: #F4F6F9;
+}
+QFrame#mainCard {
+    background-color: #ffffff;
+    border: 1px solid #e1e8f0;
+    border-radius: 20px;
+}
+QTabWidget::pane {
+    border: none;
+    background-color: #ffffff;
+}
+QTabBar::tab {
+    background-color: #F4F6F9;
+    color: #576574;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    min-width: 185px;
+    padding: 11px 14px;
+    margin-right: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+QTabBar::tab:selected {
+    background-color: #ffffff;
+    color: #2e86de;
+    border-top: 3px solid #2e86de;
+}
+QLineEdit {
+    background-color: #F4F6F9;
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 13px;
+    color: #2c3e50;
+}
+QLineEdit:focus {
+    background-color: #ffffff;
+    border: 1.5px solid #2e86de;
+}
+QPushButton#btn_sahip_giris, QPushButton#btn_vet_giris {
+    background-color: #2e86de;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+QPushButton#btn_sahip_giris:hover, QPushButton#btn_vet_giris:hover {
+    background-color: #1b6ec2;
+}
+QPushButton#btn_sifremi_unuttum {
+    background-color: transparent;
+    color: #758AA2;
+    border: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+QPushButton#btn_sifremi_unuttum:hover {
+    color: #2e86de;
+    text-decoration: underline;
+}
+QPushButton#btn_kayit_ol {
+    background-color: #ebf5fb;
+    color: #2e86de;
+    border: 1px solid #cce5ff;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+QPushButton#btn_kayit_ol:hover {
+    background-color: #2e86de;
+    color: #ffffff;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="outerLayout">
+   <property name="leftMargin"><number>28</number></property>
+   <property name="topMargin"><number>24</number></property>
+   <property name="rightMargin"><number>28</number></property>
+   <property name="bottomMargin"><number>24</number></property>
+   <item>
+    <widget class="QFrame" name="mainCard">
+     <layout class="QVBoxLayout" name="cardLayout">
+      <property name="spacing"><number>14</number></property>
+      <property name="leftMargin"><number>24</number></property>
+      <property name="topMargin"><number>24</number></property>
+      <property name="rightMargin"><number>24</number></property>
+      <property name="bottomMargin"><number>24</number></property>
+      <item alignment="Qt::AlignHCenter">
+       <widget class="QLabel" name="lbl_logo">
+        <property name="minimumSize"><size><width>190</width><height>105</height></size></property>
+        <property name="maximumSize"><size><width>190</width><height>105</height></size></property>
+        <property name="pixmap"><pixmap>assets/logo.png</pixmap></property>
+        <property name="scaledContents"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item alignment="Qt::AlignHCenter">
+       <widget class="QLabel" name="lbl_subtitle">
+        <property name="styleSheet"><string notr="true">color: #758AA2; font-size: 13px;</string></property>
+        <property name="text"><string>Evcil Dostlarınız İçin Dijital Sağlık &amp; Randevu Sistemi</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QTabWidget" name="tabWidget">
+        <property name="currentIndex"><number>0</number></property>
+        <widget class="QWidget" name="tab_sahip">
+         <attribute name="title"><string>Hayvan Sahibi</string></attribute>
+         <layout class="QVBoxLayout" name="sahipLayout">
+          <property name="spacing"><number>12</number></property>
+          <property name="leftMargin"><number>8</number></property>
+          <property name="topMargin"><number>18</number></property>
+          <property name="rightMargin"><number>8</number></property>
+          <property name="bottomMargin"><number>8</number></property>
+          <item>
+           <widget class="QLineEdit" name="txt_sahip_email">
+            <property name="placeholderText"><string>E-posta Adresiniz</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLineEdit" name="txt_sahip_sifre">
+            <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+            <property name="placeholderText"><string>Şifreniz</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_sahip_giris">
+            <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+            <property name="text"><string>Hayvan Sahibi Olarak Giriş Yap</string></property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="tab_vet">
+         <attribute name="title"><string>Veteriner Hekim</string></attribute>
+         <layout class="QVBoxLayout" name="vetLayout">
+          <property name="spacing"><number>12</number></property>
+          <property name="leftMargin"><number>8</number></property>
+          <property name="topMargin"><number>18</number></property>
+          <property name="rightMargin"><number>8</number></property>
+          <property name="bottomMargin"><number>8</number></property>
+          <item>
+           <widget class="QLineEdit" name="txt_vet_email">
+            <property name="placeholderText"><string>Kurumsal E-posta veya Sicil No</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLineEdit" name="txt_vet_sifre">
+            <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+            <property name="placeholderText"><string>Şifreniz</string></property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_vet_giris">
+            <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+            <property name="text"><string>Veteriner Hekim Olarak Giriş Yap</string></property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+      <item alignment="Qt::AlignRight">
+       <widget class="QPushButton" name="btn_sifremi_unuttum">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>Şifremi Unuttum?</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_kayit_ol">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>Hesabınız yok mu? Hemen Kayıt Olun</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

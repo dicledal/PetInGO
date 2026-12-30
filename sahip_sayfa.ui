@@ -1,0 +1,1017 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OwnerDashboard</class>
+ <widget class="QWidget" name="OwnerDashboard">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1160</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>PetInGO - Hayvan Sahibi Paneli</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#OwnerDashboard {
+    background-color: #F4F6F9;
+}
+QFrame#sidebar {
+    background-color: #ffffff;
+    border-right: 1px solid #e1e8f0;
+    border-top-right-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+QLabel#lbl_role_badge {
+    background-color: #e8f8f5;
+    color: #10ac84;
+    border: 1px solid #c3efe3;
+    border-radius: 10px;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: bold;
+}
+QPushButton#btn_menu_anasayfa, QPushButton#btn_menu_hayvanlar, QPushButton#btn_menu_randevu, QPushButton#btn_menu_saglik, QPushButton#btn_menu_mama, QPushButton#btn_menu_mesajlar, QPushButton#btn_menu_profil {
+    background-color: transparent;
+    color: #576574;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: bold;
+}
+QPushButton#btn_menu_anasayfa:hover, QPushButton#btn_menu_hayvanlar:hover, QPushButton#btn_menu_randevu:hover, QPushButton#btn_menu_saglik:hover, QPushButton#btn_menu_mama:hover, QPushButton#btn_menu_mesajlar:hover, QPushButton#btn_menu_profil:hover {
+    background-color: #f1f6fc;
+    color: #2e86de;
+}
+QPushButton#btn_menu_anasayfa {
+    background-color: #2e86de;
+    color: #ffffff;
+}
+QPushButton#btn_cikis {
+    background-color: #fff5f5;
+    color: #e74c3c;
+    border: 1px solid #fadbd8;
+    border-radius: 10px;
+    padding: 11px;
+    font-size: 13px;
+    font-weight: bold;
+}
+QPushButton#btn_cikis:hover {
+    background-color: #e74c3c;
+    color: #ffffff;
+}
+QLineEdit, QComboBox, QDateEdit, QTimeEdit, QTextEdit, QDoubleSpinBox {
+    background-color: #ffffff;
+    border: 1px solid #dce3ec;
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 13px;
+    color: #2c3e50;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QTimeEdit:focus, QTextEdit:focus, QDoubleSpinBox:focus {
+    border: 1.5px solid #2e86de;
+}
+QPushButton#btn_hizli_randevu, QPushButton#btn_hayvan_ekle, QPushButton#btn_randevu_olustur, QPushButton#btn_mama_hesapla, QPushButton#btn_mesaj_gonder, QPushButton#btn_profil_kaydet, QPushButton#btn_sifre_degistir {
+    background-color: #2e86de;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: bold;
+}
+QPushButton#btn_hizli_randevu:hover, QPushButton#btn_hayvan_ekle:hover, QPushButton#btn_randevu_olustur:hover, QPushButton#btn_mama_hesapla:hover, QPushButton#btn_mesaj_gonder:hover, QPushButton#btn_profil_kaydet:hover, QPushButton#btn_sifre_degistir:hover {
+    background-color: #1b6ec2;
+}
+QPushButton#btn_randevu_iptal {
+    background-color: #fff5f5;
+    color: #e74c3c;
+    border: 1px solid #fadbd8;
+    border-radius: 10px;
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: bold;
+}
+QPushButton#btn_randevu_iptal:hover {
+    background-color: #e74c3c;
+    color: #ffffff;
+}
+QFrame#profile_chip {
+    background-color: #ffffff;
+    border: 1px solid #dce3ec;
+    border-radius: 12px;
+    padding: 4px 12px;
+}
+QFrame#pet_summary_card, QFrame#stat_card_asi, QFrame#stat_card_randevu,
+QFrame#widget_owner_randevular, QFrame#widget_owner_asilar,
+QFrame#card_hayvan_liste, QFrame#card_hayvan_form,
+QFrame#card_randevu_form, QFrame#card_randevu_liste,
+QFrame#card_asi_takvimi, QFrame#card_muayene_notlari,
+QFrame#card_mama_form, QFrame#card_mama_sonuc,
+QFrame#card_sohbet_vetler, QFrame#card_sohbet_alan,
+QFrame#card_owner_profil, QFrame#card_owner_sifre {
+    background-color: #ffffff;
+    border: 1px solid #e4e9f0;
+    border-radius: 16px;
+}
+QFrame#box_gram, QFrame#box_su, QFrame#box_ogun {
+    background-color: #F4F6F9;
+    border-radius: 12px;
+}
+QTableWidget {
+    background-color: #ffffff;
+    border: none;
+    gridline-color: #f1f4f8;
+    font-size: 13px;
+    color: #2c3e50;
+}
+QHeaderView::section {
+    background-color: #F4F6F9;
+    color: #758AA2;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 12px;
+}
+QListWidget {
+    background-color: transparent;
+    border: none;
+    font-size: 13px;
+    color: #4C4B5E;
+}
+QListWidget::item {
+    background-color: #F4F6F9;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 6px;
+}
+QListWidget::item:selected {
+    background-color: #2e86de;
+    color: #ffffff;
+}
+QListWidget::item:hover:!selected {
+    background-color: #ebf5fb;
+}</string>
+  </property>
+  <layout class="QHBoxLayout" name="mainLayout">
+   <property name="spacing"><number>0</number></property>
+   <property name="leftMargin"><number>0</number></property>
+   <property name="topMargin"><number>0</number></property>
+   <property name="rightMargin"><number>0</number></property>
+   <property name="bottomMargin"><number>0</number></property>
+   <item>
+    <widget class="QFrame" name="sidebar">
+     <property name="minimumSize"><size><width>245</width><height>0</height></size></property>
+     <property name="maximumSize"><size><width>245</width><height>16777215</height></size></property>
+     <layout class="QVBoxLayout" name="sidebarLayout">
+      <property name="spacing"><number>8</number></property>
+      <property name="leftMargin"><number>18</number></property>
+      <property name="topMargin"><number>20</number></property>
+      <property name="rightMargin"><number>18</number></property>
+      <property name="bottomMargin"><number>20</number></property>
+      <item alignment="Qt::AlignHCenter">
+       <widget class="QLabel" name="lbl_logo">
+        <property name="minimumSize"><size><width>170</width><height>95</height></size></property>
+        <property name="maximumSize"><size><width>170</width><height>95</height></size></property>
+        <property name="pixmap"><pixmap>assets/logo.png</pixmap></property>
+        <property name="scaledContents"><bool>true</bool></property>
+       </widget>
+      </item>
+      <item alignment="Qt::AlignHCenter">
+       <widget class="QLabel" name="lbl_role_badge">
+        <property name="text"><string>Hayvan Sahibi Paneli</string></property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="topNavSpacer">
+        <property name="orientation"><enum>Qt::Vertical</enum></property>
+        <property name="sizeType"><enum>QSizePolicy::Fixed</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>8</height></size></property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_anasayfa">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>🏠   Ana Sayfa</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_hayvanlar">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>🐾   Evcil Hayvanlarım</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_randevu">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>📅   Randevularım</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_saglik">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>💉   Aşı &amp; Muayene Geçmişi</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_mama">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>🥣   Günlük Mama Hesabı</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_mesajlar">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>💬   Veterinere Sor</string></property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_menu_profil">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>👤   Profil &amp; Hesap Ayarları</string></property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="bottomNavSpacer">
+        <property name="orientation"><enum>Qt::Vertical</enum></property>
+        <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btn_cikis">
+        <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+        <property name="text"><string>Çıkış Yap</string></property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="rightContainer">
+     <layout class="QVBoxLayout" name="rightLayout">
+      <property name="spacing"><number>15</number></property>
+      <property name="leftMargin"><number>24</number></property>
+      <property name="topMargin"><number>18</number></property>
+      <property name="rightMargin"><number>24</number></property>
+      <property name="bottomMargin"><number>18</number></property>
+      <item>
+       <layout class="QHBoxLayout" name="topBarLayout">
+        <property name="spacing"><number>12</number></property>
+        <item>
+         <widget class="QLabel" name="lbl_sayfa_baslik">
+          <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 20px; font-weight: bold;</string></property>
+          <property name="text"><string>Hoş Geldiniz 👋</string></property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="topBarSpacer">
+          <property name="orientation"><enum>Qt::Horizontal</enum></property>
+          <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QComboBox" name="cmb_aktif_hayvan">
+          <property name="minimumSize"><size><width>190</width><height>42</height></size></property>
+          <item><property name="text"><string>🐾 Aktif Dostum: Seçiniz</string></property></item>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_hizli_randevu">
+          <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+          <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+          <property name="text"><string>+ Randevu Al</string></property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="profile_chip">
+          <property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+          <layout class="QVBoxLayout" name="profileLayout">
+           <property name="spacing"><number>0</number></property>
+           <property name="topMargin"><number>4</number></property>
+           <property name="bottomMargin"><number>4</number></property>
+           <item>
+            <widget class="QLabel" name="lbl_sahip_isim">
+             <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 13px; font-weight: bold;</string></property>
+             <property name="text"><string>Hayvan Sahibi Adı</string></property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QLabel" name="lbl_sahip_tel">
+             <property name="styleSheet"><string notr="true">color: #758AA2; font-size: 11px;</string></property>
+             <property name="text"><string>05XX XXX XX XX</string></property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QStackedWidget" name="stackedWidget">
+        <property name="currentIndex"><number>0</number></property>
+        <widget class="QWidget" name="page_anasayfa">
+         <layout class="QVBoxLayout" name="page0Layout">
+          <property name="spacing"><number>16</number></property>
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <item>
+           <layout class="QHBoxLayout" name="topCardsLayout" stretch="2,1,1">
+            <property name="spacing"><number>16</number></property>
+            <item>
+             <widget class="QFrame" name="pet_summary_card">
+              <property name="minimumSize"><size><width>0</width><height>105</height></size></property>
+              <layout class="QVBoxLayout" name="petSummaryLayout">
+               <item>
+                <widget class="QLabel" name="lbl_pet_kart_ad">
+                 <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 18px; font-weight: bold;</string></property>
+                 <property name="text"><string>🐾 Henüz Evcil Hayvan Seçilmedi</string></property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="lbl_pet_kart_detay">
+                 <property name="styleSheet"><string notr="true">color: #576574; font-size: 13px;</string></property>
+                 <property name="text"><string>Tür / Irk: -   |   Yaş: -   |   Kilo: -   |   Çip No: -</string></property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+            <item>
+             <widget class="QFrame" name="stat_card_randevu">
+              <property name="minimumSize"><size><width>0</width><height>105</height></size></property>
+              <layout class="QVBoxLayout" name="statRandevuLayout">
+               <item>
+                <widget class="QLabel" name="lbl_stat_r_title">
+                 <property name="styleSheet"><string notr="true">color: #758AA2; font-size: 12px; font-weight: bold;</string></property>
+                 <property name="text"><string>AKTİF RANDEVULARIM</string></property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="lbl_stat_r_num">
+                 <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 26px; font-weight: bold;</string></property>
+                 <property name="text"><string>0</string></property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+            <item>
+             <widget class="QFrame" name="stat_card_asi">
+              <property name="minimumSize"><size><width>0</width><height>105</height></size></property>
+              <layout class="QVBoxLayout" name="statAsiLayout">
+               <item>
+                <widget class="QLabel" name="lbl_stat_a_title">
+                 <property name="styleSheet"><string notr="true">color: #758AA2; font-size: 12px; font-weight: bold;</string></property>
+                 <property name="text"><string>YAKLAŞAN AŞI / KONTROL</string></property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QLabel" name="lbl_stat_a_num">
+                 <property name="styleSheet"><string notr="true">color: #10ac84; font-size: 26px; font-weight: bold;</string></property>
+                 <property name="text"><string>0</string></property>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="bottomWidgetsLayout" stretch="3,2">
+            <property name="spacing"><number>16</number></property>
+            <item>
+             <widget class="QFrame" name="widget_owner_randevular">
+              <layout class="QVBoxLayout" name="ownerRandevuLayout">
+               <item>
+                <widget class="QLabel" name="lbl_w_owner_r_baslik">
+                 <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 15px; font-weight: bold;</string></property>
+                 <property name="text"><string>📅  Yaklaşan ve Geçmiş Randevularım</string></property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QTableWidget" name="tbl_owner_ozet_randevu">
+                 <column><property name="text"><string>Tarih &amp; Saat</string></property></column>
+                 <column><property name="text"><string>Dostum</string></property></column>
+                 <column><property name="text"><string>Veteriner / Klinik</string></property></column>
+                 <column><property name="text"><string>Durum</string></property></column>
+                </widget>
+               </item>
+              </layout>
+             </widget>
+            </item>
+            <item>
+             <widget class="QFrame" name="widget_owner_asilar">
+              <layout class="QVBoxLayout" name="ownerAsiLayout">
+               <item>
+                <widget class="QLabel" name="lbl_w_owner_a_baslik">
+                 <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 15px; font-weight: bold;</string></property>
+                 <property name="text"><string>💉  Aşı &amp; Kontrol Hatırlatıcılarım</string></property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QListWidget" name="list_owner_asilar"/>
+               </item>
+              </layout>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="page_hayvanlarim">
+         <layout class="QHBoxLayout" name="page1Layout" stretch="3,2">
+          <property name="spacing"><number>16</number></property>
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <item>
+           <widget class="QFrame" name="card_hayvan_liste">
+            <layout class="QVBoxLayout" name="hayvanListeLayout">
+             <property name="leftMargin"><number>18</number></property>
+             <property name="topMargin"><number>18</number></property>
+             <property name="rightMargin"><number>18</number></property>
+             <property name="bottomMargin"><number>18</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_hayvanlarim_baslik">
+               <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 16px; font-weight: bold;</string></property>
+               <property name="text"><string>🐾  Kayıtlı Evcil Hayvanlarım</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableWidget" name="tbl_hayvanlarim">
+               <column><property name="text"><string>Adı</string></property></column>
+               <column><property name="text"><string>Tür</string></property></column>
+               <column><property name="text"><string>Irk</string></property></column>
+               <column><property name="text"><string>Yaş</string></property></column>
+               <column><property name="text"><string>Kilo (kg)</string></property></column>
+               <column><property name="text"><string>Çip No</string></property></column>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_hayvan_form">
+            <layout class="QVBoxLayout" name="hayvanFormLayout">
+             <property name="spacing"><number>11</number></property>
+             <property name="leftMargin"><number>18</number></property>
+             <property name="topMargin"><number>18</number></property>
+             <property name="rightMargin"><number>18</number></property>
+             <property name="bottomMargin"><number>18</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_hayvan_ekle_baslik">
+               <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 16px; font-weight: bold;</string></property>
+               <property name="text"><string>+ Yeni Evcil Hayvan Ekle</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_pet_ad">
+               <property name="placeholderText"><string>Hayvanın Adı (Örn: Pamuk)</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_pet_tur">
+               <item><property name="text"><string>Kedi</string></property></item>
+               <item><property name="text"><string>Köpek</string></property></item>
+               <item><property name="text"><string>Kuş</string></property></item>
+               <item><property name="text"><string>Diğer</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_pet_irk">
+               <property name="placeholderText"><string>Irk / Cins (Örn: Tekir, Golden)</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_pet_yas">
+               <property name="placeholderText"><string>Yaş (Örn: 2)</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_pet_kilo">
+               <property name="placeholderText"><string>Kilo kg (Örn: 4.5)</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_pet_cip">
+               <property name="placeholderText"><string>Mikroçip Numarası (Varsa)</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_hayvan_ekle">
+               <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+               <property name="text"><string>Dostumu Kaydet</string></property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="page_randevular">
+         <layout class="QHBoxLayout" name="page2Layout" stretch="2,3">
+          <property name="spacing"><number>16</number></property>
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <item>
+           <widget class="QFrame" name="card_randevu_form">
+            <layout class="QVBoxLayout" name="randevuFormLayout">
+             <property name="spacing"><number>11</number></property>
+             <property name="leftMargin"><number>18</number></property>
+             <property name="topMargin"><number>18</number></property>
+             <property name="rightMargin"><number>18</number></property>
+             <property name="bottomMargin"><number>18</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_randevu_al_baslik">
+               <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 16px; font-weight: bold;</string></property>
+               <property name="text"><string>📅  Yeni Randevu Oluştur</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_randevu_hayvan">
+               <item><property name="text"><string>Evcil Hayvan Seçiniz...</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_randevu_vet">
+               <item><property name="text"><string>Veteriner Hekim / Klinik Seçiniz...</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateEdit" name="date_randevu">
+               <property name="calendarPopup"><bool>true</bool></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTimeEdit" name="time_randevu"/>
+             </item>
+             <item>
+              <widget class="QTextEdit" name="txt_randevu_sikayet">
+               <property name="placeholderText"><string>Randevu sebebi veya şikayetiniz (Örn: Genel kontrol, karma aşı)...</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_randevu_olustur">
+               <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+               <property name="text"><string>Randevu Talebi Gönder</string></property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_randevu_liste">
+            <layout class="QVBoxLayout" name="randevuListeLayout">
+             <property name="leftMargin"><number>18</number></property>
+             <property name="topMargin"><number>18</number></property>
+             <property name="rightMargin"><number>18</number></property>
+             <property name="bottomMargin"><number>18</number></property>
+             <item>
+              <layout class="QHBoxLayout" name="ownerRandevuTopLayout">
+               <item>
+                <widget class="QLabel" name="lbl_randevularim_baslik">
+                 <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 16px; font-weight: bold;</string></property>
+                 <property name="text"><string>Tüm Randevularım</string></property>
+                </widget>
+               </item>
+               <item>
+                <spacer name="ownerRandevuSpacer">
+                 <property name="orientation"><enum>Qt::Horizontal</enum></property>
+                 <property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property>
+                </spacer>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btn_randevu_iptal">
+                 <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+                 <property name="text"><string>Seçili Randevuyu İptal Et</string></property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QTableWidget" name="tbl_owner_randevular">
+               <column><property name="text"><string>Tarih &amp; Saat</string></property></column>
+               <column><property name="text"><string>Hayvan</string></property></column>
+               <column><property name="text"><string>Klinik / Hekim</string></property></column>
+               <column><property name="text"><string>Talep</string></property></column>
+               <column><property name="text"><string>Durum</string></property></column>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="page_saglik">
+         <layout class="QVBoxLayout" name="page3Layout" stretch="1,1">
+          <property name="spacing"><number>16</number></property>
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <item>
+           <widget class="QFrame" name="card_asi_takvimi">
+            <layout class="QVBoxLayout" name="asiTakvimiLayout">
+             <property name="leftMargin"><number>18</number></property>
+             <property name="topMargin"><number>16</number></property>
+             <property name="rightMargin"><number>18</number></property>
+             <property name="bottomMargin"><number>16</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_asi_takvimi_baslik">
+               <property name="styleSheet"><string notr="true">color: #10ac84; font-size: 16px; font-weight: bold;</string></property>
+               <property name="text"><string>💉  Aşı Takvimi &amp; Doz Planlaması</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableWidget" name="tbl_owner_asilar">
+               <column><property name="text"><string>Hayvan</string></property></column>
+               <column><property name="text"><string>Aşı Adı</string></property></column>
+               <column><property name="text"><string>Uygulama Tarihi</string></property></column>
+               <column><property name="text"><string>Sonraki Doz Tarihi</string></property></column>
+               <column><property name="text"><string>Veteriner Hekim</string></property></column>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_muayene_notlari">
+            <layout class="QVBoxLayout" name="muayeneNotlariLayout">
+             <property name="leftMargin"><number>18</number></property>
+             <property name="topMargin"><number>16</number></property>
+             <property name="rightMargin"><number>18</number></property>
+             <property name="bottomMargin"><number>16</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_muayene_not_baslik">
+               <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 16px; font-weight: bold;</string></property>
+               <property name="text"><string>🩺  Muayene Geçmişi &amp; Hekim Notları</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTableWidget" name="tbl_owner_muayeneler">
+               <column><property name="text"><string>Muayene Tarihi</string></property></column>
+               <column><property name="text"><string>Hayvan</string></property></column>
+               <column><property name="text"><string>Klinik / Hekim</string></property></column>
+               <column><property name="text"><string>Yapılan İşlem / Teşhis</string></property></column>
+               <column><property name="text"><string>Hekim Notu &amp; Reçete</string></property></column>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="page_mama">
+         <layout class="QHBoxLayout" name="page4MamaLayout" stretch="2,3">
+          <property name="spacing"><number>16</number></property>
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <item>
+           <widget class="QFrame" name="card_mama_form">
+            <layout class="QVBoxLayout" name="mamaFormLayout">
+             <property name="spacing"><number>12</number></property>
+             <property name="leftMargin"><number>20</number></property>
+             <property name="topMargin"><number>20</number></property>
+             <property name="rightMargin"><number>20</number></property>
+             <property name="bottomMargin"><number>20</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_mama_baslik">
+               <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 17px; font-weight: bold;</string></property>
+               <property name="text"><string>🥣  Günlük Mama &amp; Su Hesaplayıcı</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_mama_hayvan">
+               <item><property name="text"><string>Kayıtlı Hayvandan Seç (İsteğe Bağlı)...</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_mama_tur">
+               <item><property name="text"><string>Kedi</string></property></item>
+               <item><property name="text"><string>Köpek</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDoubleSpinBox" name="spin_mama_kilo">
+               <property name="suffix"><string> kg</string></property>
+               <property name="decimals"><number>1</number></property>
+               <property name="minimum"><double>0.500000000000000</double></property>
+               <property name="maximum"><double>90.000000000000000</double></property>
+               <property name="value"><double>4.000000000000000</double></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_mama_yas_donem">
+               <item><property name="text"><string>Yavru (0 - 12 Ay)</string></property></item>
+               <item><property name="text"><string>Yetişkin (1 - 7 Yaş)</string></property></item>
+               <item><property name="text"><string>Yaşlı (7+ Yaş)</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_mama_kisir">
+               <item><property name="text"><string>Kısırlaştırılmış</string></property></item>
+               <item><property name="text"><string>Kısırlaştırılmamış</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="cmb_mama_aktivite">
+               <item><property name="text"><string>Düşük Aktivite (Ev / Sakin)</string></property></item>
+               <item><property name="text"><string>Orta Aktivite (Normal)</string></property></item>
+               <item><property name="text"><string>Yüksek Aktivite (Çok Hareketli)</string></property></item>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_mama_hesapla">
+               <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+               <property name="text"><string>Günlük İhtiyacı Hesapla</string></property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_mama_sonuc">
+            <layout class="QVBoxLayout" name="mamaSonucLayout">
+             <property name="spacing"><number>16</number></property>
+             <property name="leftMargin"><number>22</number></property>
+             <property name="topMargin"><number>22</number></property>
+             <property name="rightMargin"><number>22</number></property>
+             <property name="bottomMargin"><number>22</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_mama_sonuc_baslik">
+               <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 17px; font-weight: bold;</string></property>
+               <property name="text"><string>📊  Beslenme Planı Sonucu</string></property>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="mamaBoxesLayout">
+               <property name="spacing"><number>12</number></property>
+               <item>
+                <widget class="QFrame" name="box_gram">
+                 <property name="minimumSize"><size><width>0</width><height>95</height></size></property>
+                 <layout class="QVBoxLayout" name="boxGramLayout">
+                  <item>
+                   <widget class="QLabel" name="lbl_gram_title">
+                    <property name="styleSheet"><string notr="true">color: #758AA2; font-size: 11px; font-weight: bold;</string></property>
+                    <property name="text"><string>GÜNLÜK KURU MAMA</string></property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="lbl_gram_deger">
+                    <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 24px; font-weight: bold;</string></property>
+                    <property name="text"><string>- gr</string></property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <widget class="QFrame" name="box_su">
+                 <property name="minimumSize"><size><width>0</width><height>95</height></size></property>
+                 <layout class="QVBoxLayout" name="boxSuLayout">
+                  <item>
+                   <widget class="QLabel" name="lbl_su_title">
+                    <property name="styleSheet"><string notr="true">color: #758AA2; font-size: 11px; font-weight: bold;</string></property>
+                    <property name="text"><string>GÜNLÜK SU İHTİYACI</string></property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="lbl_su_deger">
+                    <property name="styleSheet"><string notr="true">color: #10ac84; font-size: 24px; font-weight: bold;</string></property>
+                    <property name="text"><string>- ml</string></property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+               <item>
+                <widget class="QFrame" name="box_ogun">
+                 <property name="minimumSize"><size><width>0</width><height>95</height></size></property>
+                 <layout class="QVBoxLayout" name="boxOgunLayout">
+                  <item>
+                   <widget class="QLabel" name="lbl_ogun_title">
+                    <property name="styleSheet"><string notr="true">color: #758AA2; font-size: 11px; font-weight: bold;</string></property>
+                    <property name="text"><string>ÖNERİLEN ÖĞÜN</string></property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="lbl_ogun_deger">
+                    <property name="styleSheet"><string notr="true">color: #ff9f43; font-size: 24px; font-weight: bold;</string></property>
+                    <property name="text"><string>- Öğün</string></property>
+                   </widget>
+                  </item>
+                 </layout>
+                </widget>
+               </item>
+              </layout>
+             </item>
+             <item>
+              <widget class="QLabel" name="lbl_mama_tavsiye">
+               <property name="styleSheet"><string notr="true">background-color: #ebf5fb; color: #2c3e50; border-radius: 12px; padding: 15px; font-size: 13px;</string></property>
+               <property name="text"><string>Sol taraftan dostunuzun bilgilerini seçip "Günlük İhtiyacı Hesapla" butonuna bastığınızda kişiselleştirilmiş beslenme önerisi burada görünecektir.</string></property>
+               <property name="wordWrap"><bool>true</bool></property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="mamaSpacer">
+               <property name="orientation"><enum>Qt::Vertical</enum></property>
+               <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+              </spacer>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="page_mesajlar">
+         <layout class="QHBoxLayout" name="page5MesajLayout" stretch="1,2">
+          <property name="spacing"><number>16</number></property>
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <item>
+           <widget class="QFrame" name="card_sohbet_vetler">
+            <layout class="QVBoxLayout" name="vetlerLayout">
+             <property name="leftMargin"><number>15</number></property>
+             <property name="topMargin"><number>15</number></property>
+             <property name="rightMargin"><number>15</number></property>
+             <property name="bottomMargin"><number>15</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_vetler_baslik">
+               <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 15px; font-weight: bold;</string></property>
+               <property name="text"><string>🩺  Veteriner Hekimler</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QListWidget" name="list_sohbet_vetler"/>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_sohbet_alan">
+            <layout class="QVBoxLayout" name="sohbetAlanLayout">
+             <property name="spacing"><number>12</number></property>
+             <property name="leftMargin"><number>18</number></property>
+             <property name="topMargin"><number>18</number></property>
+             <property name="rightMargin"><number>18</number></property>
+             <property name="bottomMargin"><number>18</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_aktif_sohbet_vet">
+               <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 15px; font-weight: bold;</string></property>
+               <property name="text"><string>Veteriner seçilmedi</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QTextEdit" name="txt_sohbet_gecmisi">
+               <property name="readOnly"><bool>true</bool></property>
+               <property name="placeholderText"><string>Veteriner hekiminizle olan mesajlaşmalarınız burada görünür...</string></property>
+              </widget>
+             </item>
+             <item>
+              <layout class="QHBoxLayout" name="mesajGonderLayout">
+               <item>
+                <widget class="QLineEdit" name="txt_yeni_mesaj">
+                 <property name="placeholderText"><string>Veteriner hekime sorunuzu yazın...</string></property>
+                </widget>
+               </item>
+               <item>
+                <widget class="QPushButton" name="btn_mesaj_gonder">
+                 <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+                 <property name="text"><string>Gönder</string></property>
+                </widget>
+               </item>
+              </layout>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="page_profil">
+         <layout class="QHBoxLayout" name="page6ProfilLayout" stretch="3,2">
+          <property name="spacing"><number>16</number></property>
+          <property name="leftMargin"><number>0</number></property>
+          <property name="topMargin"><number>0</number></property>
+          <property name="rightMargin"><number>0</number></property>
+          <property name="bottomMargin"><number>0</number></property>
+          <item>
+           <widget class="QFrame" name="card_owner_profil">
+            <layout class="QVBoxLayout" name="ownerProfilFormLayout">
+             <property name="spacing"><number>13</number></property>
+             <property name="leftMargin"><number>22</number></property>
+             <property name="topMargin"><number>22</number></property>
+             <property name="rightMargin"><number>22</number></property>
+             <property name="bottomMargin"><number>22</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_owner_profil_baslik">
+               <property name="styleSheet"><string notr="true">color: #2e86de; font-size: 17px; font-weight: bold;</string></property>
+               <property name="text"><string>👤  Kişisel Bilgilerim &amp; İletişim</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_profil_ad">
+               <property name="placeholderText"><string>Ad Soyad</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_profil_email">
+               <property name="placeholderText"><string>E-posta Adresi</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_profil_tel">
+               <property name="placeholderText"><string>Telefon Numarası (05XX...)</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_profil_adres">
+               <property name="placeholderText"><string>Şehir / Açık Adres</string></property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="ownerProfilSpacer1">
+               <property name="orientation"><enum>Qt::Vertical</enum></property>
+               <property name="sizeHint" stdset="0"><size><width>20</width><height>20</height></size></property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_profil_kaydet">
+               <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+               <property name="text"><string>Bilgileri Güncelle</string></property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="card_owner_sifre">
+            <layout class="QVBoxLayout" name="ownerSifreFormLayout">
+             <property name="spacing"><number>13</number></property>
+             <property name="leftMargin"><number>22</number></property>
+             <property name="topMargin"><number>22</number></property>
+             <property name="rightMargin"><number>22</number></property>
+             <property name="bottomMargin"><number>22</number></property>
+             <item>
+              <widget class="QLabel" name="lbl_owner_sifre_baslik">
+               <property name="styleSheet"><string notr="true">color: #2c3e50; font-size: 17px; font-weight: bold;</string></property>
+               <property name="text"><string>🔒  Güvenlik &amp; Şifre Değiştir</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_mevcut_sifre">
+               <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+               <property name="placeholderText"><string>Mevcut Şifreniz</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_yeni_sifre">
+               <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+               <property name="placeholderText"><string>Yeni Şifre</string></property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="txt_yeni_sifre_tekrar">
+               <property name="echoMode"><enum>QLineEdit::Password</enum></property>
+               <property name="placeholderText"><string>Yeni Şifre (Tekrar)</string></property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="ownerProfilSpacer2">
+               <property name="orientation"><enum>Qt::Vertical</enum></property>
+               <property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btn_sifre_degistir">
+               <property name="cursor"><cursorShape>PointingHandCursor</cursorShape></property>
+               <property name="text"><string>Şifreyi Güncelle</string></property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
